@@ -1,1 +1,4 @@
-Welcome to the cloudpad wiki!
+Welcome to the Cloudpad wiki!
+
+* [[Configuration|Configuration]]
+* [[Usage|Usage]]
