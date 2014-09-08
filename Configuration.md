@@ -1,4 +1,4 @@
-Before you can execute any commands, you need to specify your configuration options. Most of your configuration can be specified in *config/deploy.rb*. Any stage-specific configuration should be specified in *config/deploy/[stage].rb*
+Before you can execute any commands, you need to specify your configuration options. Most of your configuration can be specified in `config/deploy.rb`. Any stage-specific configuration should be specified in `config/deploy/[stage].rb`
 
 ### Global Options
 
