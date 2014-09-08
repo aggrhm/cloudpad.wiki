@@ -1,4 +1,4 @@
-Running a command in cloudpad will generally take the following form:
+Running a command in Cloudpad will generally take the following form:
 
     $ bundle exec cap <stage> <command> <option flags>
     $ bundle exec cap production docker:add type=job
