@@ -70,9 +70,19 @@ If you are using any extensions, you can run the relevant commands now. For exam
 $ bundle exec cap production starter:install:all
 ```
 
+## Provision Launcher
+
+The machine that will be running the Cloudpad commands is known as the `launcher`. This machine needs to have docker installed:
+
+```sh
+$ bundle exec cap production launcher:ensure_docker
+```
+
+## What's Next?
+
 Now you are ready to:
 
-1. Add and provision your hosts
-2. Write your configuration file
-3. Build your images
+1. Write your configuration file
+2. Build your images
+3. Add and provision your hosts
 4. Deploy your containers
