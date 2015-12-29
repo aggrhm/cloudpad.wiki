@@ -165,6 +165,6 @@ set :services, {
 
 Note the ability to use environment variables, which will be parsed at runtime on the container.
 
-[configuration]: ../api/configuration
-[dfi]: ../api/dockerfile_instructions
-[managing_containers]: managing_containers
+[configuration]: Configuration-API
+[dfi]: Dockerfile-Instructions
+[managing_containers]: Managing-Containers
