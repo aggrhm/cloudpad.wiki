@@ -4,6 +4,7 @@
 * [[Configuration|Configuration-Guide]]
 * [[Building Images|Building-Images]]
 * [[Managing Hosts|Managing-Hosts]]
+* [[Managing Containers|Managing-Containers]]
 
 ## APIs
 * [[Configuration API|Configuration-API]]
