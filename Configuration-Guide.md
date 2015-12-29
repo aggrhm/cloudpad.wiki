@@ -75,7 +75,8 @@ Also note the params `repos`, `available_services`, and `available_services`. Th
 ## Containers
 
 ```ruby
-define :container_types, {
+define :container_types do 
+    {
 	# a container for running the todo web front end
 	todo_web: {
 
@@ -105,7 +106,8 @@ define :container_types, {
 		# map volume on host at /volumes/mongo_data.[inst_num] to /data/db in container
 		volumes: {:mongo_data => {cpath: "/data/db"}}
 	}
-}
+    }
+end
 ```
 
 The container types specify the different types of containers that can be launched on your hosts. Specically, it controls what's passed to the docker command when a container is launched. Here is where you can specify the image, port mappings, volumes, and services appropriate for the container type.
@@ -120,16 +122,18 @@ As you can see, both the `todo_web` and `todo_job` container types are based on 
 ## Repositories
 
 ```ruby
-define :repos, {
-	todo_app: {
-		url: "git@github.com:johnsmith/todo_app.git",
-		branch: "master",
-		scripts: [
-			"bundle install --frozen --without development test",
-			"bundle exec rake assets:precompile"
-		]
-	}
-}
+define :repos do
+    {
+        todo_app: {
+            url: "git@github.com:johnsmith/todo_app.git",
+            branch: "master",
+            scripts: [
+                "bundle install --frozen --without development test",
+                "bundle exec rake assets:precompile"
+            ]
+        }
+    }
+end
 ```
 
 Cloudpad comes with support for installing version-controlled files to an image. Once added, any `repo` that is referred to by an image is automatically updated before the image is built. Presently, Cloudpad only supports repos that are git-accessible.
@@ -140,12 +144,12 @@ Note that the branch and scripts can be specified to further tailor the updating
 
 ```ruby
 define :services do 
-  {
-    unicorn: "cd /app && bundle exec unicorn -c /root/conf/unicorn.rb",
-    nginx: "nginx",
-    mongodb: "/usr/bin/mongod --bind_ip 0.0.0.0 --logpath /var/log/mongodb.log"
-    job_processor: "cd /app && bundle exec script/job_processor -D -e $RACK_ENV"
-  }
+    {
+        unicorn: "cd /app && bundle exec unicorn -c /root/conf/unicorn.rb",
+        nginx: "nginx",
+        mongodb: "/usr/bin/mongod --bind_ip 0.0.0.0 --logpath /var/log/mongodb.log"
+        job_processor: "cd /app && bundle exec script/job_processor -D -e $RACK_ENV"
+    }
 end
 ```
 
