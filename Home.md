@@ -6,6 +6,9 @@
 * [[Managing Hosts|Managing-Hosts]]
 * [[Managing Containers|Managing-Containers]]
 
+## Advanced Topics
+* [[Dockerfile Instructions|Dockerfile-Instructions]]
+
 ## APIs
 * [[Configuration API|Configuration-API]]
 * [[Commands|Commands]]
