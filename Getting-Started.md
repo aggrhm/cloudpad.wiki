@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will step you through setting up a new deployment application with Cloudpad.
 
 ## Installing
