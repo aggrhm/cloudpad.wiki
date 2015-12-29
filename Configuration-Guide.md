@@ -79,35 +79,35 @@ Also note the params `repos`, `available_services`, and `available_services`. Th
 ```ruby
 define :container_types do 
     {
-	# a container for running the todo web front end
-	todo_web: {
+        # a container for running the todo web front end
+        todo_web: {
 
-		# We want to build on the :todo image
-		image: :todo,
+            # We want to build on the :todo image
+            image: :todo,
 
-		# We want to run unicorn and nginx
-		services: ['unicorn', 'nginx']
+            # We want to run unicorn and nginx
+            services: ['unicorn', 'nginx']
 
-		# We want to map port 3000 of the container to port 80 on the host,
-		# and we don't want to incorporate the instance number of the container into
-		# the port mapping. Let's call the port mapping :app.
-		ports: {:app => {cport: 3000, hport: 80, no_range: true}}
-	}
-	todo_job: {
-		image: :todo,
-		services: ['job_processor']
+            # We want to map port 3000 of the container to port 80 on the host,
+            # and we don't want to incorporate the instance number of the container into
+            # the port mapping. Let's call the port mapping :app.
+            ports: {:app => {cport: 3000, hport: 80, no_range: true}}
+        }
+        todo_job: {
+            image: :todo,
+            services: ['job_processor']
 
-		# make sure this container type is ran on this host only
-		hosts: ["host1"]
-	}
-	mongo: {
+            # make sure this container type is ran on this host only
+            hosts: ["host1"]
+        }
+        mongo: {
 
-		# automatically assumes image is :mongo, so this isn't needed
-		image: :mongo,
+            # automatically assumes image is :mongo, so this isn't needed
+            image: :mongo,
 
-		# map volume on host at /volumes/mongo_data.[inst_num] to /data/db in container
-		volumes: {:mongo_data => {cpath: "/data/db"}}
-	}
+            # map volume on host at /volumes/mongo_data.[inst_num] to /data/db in container
+            volumes: {:mongo_data => {cpath: "/data/db"}}
+        }
     }
 end
 ```
