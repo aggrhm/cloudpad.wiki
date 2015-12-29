@@ -1,5 +1,7 @@
-## Getting Started
+## Guides
 
 * [[Getting Started|Getting-Started]]
-* [[Configuration|Configuration]]
+
+## APIs
+* [[Configuration API|Configuration-API]]
 * [[Usage|Usage]]
