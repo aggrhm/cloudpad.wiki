@@ -4,4 +4,4 @@
 
 ## APIs
 * [[Configuration API|Configuration-API]]
-* [[Usage|Usage]]
+* [[Commands|Commands]]
