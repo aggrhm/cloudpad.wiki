@@ -1,5 +1,3 @@
-# Usage
-
 Running a command in Cloudpad will generally take the following form:
 
     $ bundle exec cap <stage> <command> <option flags>
