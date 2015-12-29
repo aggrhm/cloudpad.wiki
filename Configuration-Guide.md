@@ -38,28 +38,30 @@ First you'll want to define some basic settings for your Application. See [Confi
 ## Images
 
 ```ruby
-define :images, {
-	# our rails app, built into an image
-	todo: {
+define :images do
+    {
+        # our rails app, built into an image
+        todo: {
 
-		# We want to use the file manifests/rails-app.dockerfile
-		manifest: 'rails-app'
+            # We want to use the file manifests/rails-app.dockerfile
+            manifest: 'rails-app'
 
-		# We want the :todo_app repo to be installed at /app
-		repos: {todo_app: "/app"}		
+            # We want the :todo_app repo to be installed at /app
+            repos: {todo_app: "/app"}		
 
-		# We want to install some service scripts, but not activate them, just make them available for the container. We will see where these are defined later.
-		available_services: ['unicorn', 'nginx', 'job_processor']
+            # We want to install some service scripts, but not activate them, just make them available for the container. We will see where these are defined later.
+            available_services: ['unicorn', 'nginx', 'job_processor']
 
-	}
-	mongo: {
-		# We want to use the file manifests/mongo.dockerfile
-		manifest: 'mongodb'
+        }
+        mongo: {
+            # We want to use the file manifests/mongo.dockerfile
+            manifest: 'mongodb'
 
-		# We want to install AND activate services
-		services: ['mongodb']
-	}
-}
+            # We want to install AND activate services
+            services: ['mongodb']
+        }
+    }
+end
 ```
 
 The first thing you should think about when deploying with Cloudpad is: *What are my images?* Maybe you are running a Wordpress installation. Sounds like you might need a Wordpress app image and a MySQL image. Or perhaps maybe if you're running a Rails app; you might need your Rails app image, a MongoDB image, and a Redis image.
