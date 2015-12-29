@@ -1,7 +1,7 @@
 ## Guides
 
 * [[Getting Started|Getting-Started]]
-* [[Configuration|Configuration]]
+* [[Configuration|Configuration-Guide]]
 * [[Building Images|Building Images]]
 
 ## APIs
