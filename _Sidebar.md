@@ -1,4 +1,4 @@
-**[[Cloudpad|Home]]**
+[[Home|Home]]
 
 ## Guides
 
