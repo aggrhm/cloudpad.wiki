@@ -75,7 +75,7 @@ Also note the params `repos`, `available_services`, and `available_services`. Th
 ## Containers
 
 ```ruby
-set :container_types, {
+define :container_types, {
 	# a container for running the todo web front end
 	todo_web: {
 
@@ -120,7 +120,7 @@ As you can see, both the `todo_web` and `todo_job` container types are based on 
 ## Repositories
 
 ```ruby
-set :repos, {
+define :repos, {
 	todo_app: {
 		url: "git@github.com:johnsmith/todo_app.git",
 		branch: "master",
@@ -139,12 +139,14 @@ Note that the branch and scripts can be specified to further tailor the updating
 ## Container Services
 
 ```ruby
-set :services, {
-	unicorn: "cd /app && bundle exec unicorn -c /root/conf/unicorn.rb",
-	nginx: "nginx",
-	mongodb: "/usr/bin/mongod --bind_ip 0.0.0.0 --logpath /var/log/mongodb.log"
-	job_processor: "cd /app && bundle exec script/job_processor -D -e $RACK_ENV"
-}
+define :services do 
+  {
+    unicorn: "cd /app && bundle exec unicorn -c /root/conf/unicorn.rb",
+    nginx: "nginx",
+    mongodb: "/usr/bin/mongod --bind_ip 0.0.0.0 --logpath /var/log/mongodb.log"
+    job_processor: "cd /app && bundle exec script/job_processor -D -e $RACK_ENV"
+  }
+end
 ```
 
 As noted earlier, this applies to images based on the Phusion Base Image. The `services` param defines bash scripts that should be installed to `/etc/service/[service_name]/run`. Defining them here allows you to not have to create your own files, instead they are created and added to your context automatically.
