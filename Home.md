@@ -32,8 +32,7 @@ As of writing this the hosts that are part of Cloudpad must run the following. E
 
 It is recommended that the images that you build be built on top of Phusion Base Image for full functionality, although this is not required.
 
-## Upcoming Features
+## Todo
 
-1. CoreOS and Fleet integration
+1. Run etcd on Launcher instead of on hosts (as docker container)
 2. Better tagging of built and stored images for rollbacks
-3. Public registry support
