@@ -4,7 +4,25 @@ In Cloudpad, the `Host` is the VM or bare-metal machine that will be running you
 
 Cloudpad stores a local registry of the hosts that support your application. Once a `Host` is registered with Cloudpad, it can be automatically provisioned from a bare-bones Ubuntu install using the `host:provision` command.
 
-## Adding a new host
+## Creating a Host
+
+Cloudpad works with hosts by assuming you will creating them at your respective provider (e.g. Digital Ocean, AWS, OpenStack, etc). Once created, you can provision them as shown below.
+
+### Create SSH Key
+
+Before creating your hosts, you will want to setup an SSH key that your launcher can use to access them. Create this key in your context keys directory.
+
+```sh
+$ cd /path/to/deploy/context/keys
+$ ssh-keygen -t rsa -f host.key
+```
+The Launcher will now use this key when connecting your hosts.
+
+### Create Host
+
+Now when you create each host, be sure to use the `host.key.pub` as the access key for the server.
+
+## Registering a new host
 
 After you've setup your deployment directory, you'll want to register all your hosts that support your application's containers. To add a new host, run the following command:
 
