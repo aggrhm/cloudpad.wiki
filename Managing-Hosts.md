@@ -42,4 +42,4 @@ This will perform the following actions:
 1. Install docker.io if not installed.
 2. Install and run etcd if not installed.
 
-**NOTE:** If a host is ever restarted, you need to ensure that etcd is restarted. Running `hosts:provision` again will resolve this. Automatic restarting of etcd will be added in the future.
+**NOTE:** If a host is ever restarted, you need to ensure that etcd is restarted. Running `hosts:provision` again will resolve this. Running etcd from a host container will be added in the future.
