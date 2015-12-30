@@ -9,7 +9,7 @@ Running a command in Cloudpad will generally take the following form:
 
 Builds the docker images specified by your configuration, tags them as `latest`, and pushes them to the private registry. If a type or group is specified, only images belonging to that type/group will be built and pushed. If no type or group is specified, all images are built and pushed.
 
-    $ bundle exec cap production docker:build [type=<type>] [group=<group>]
+    $ bundle exec cap production docker:build [image=<image>] [type=<type>] [group=<group>] [skip_update_repos=1] [run_repo_scripts=1]
 
 
 ## Deploying Images
