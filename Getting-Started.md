@@ -72,10 +72,20 @@ $ bundle exec cap production starter:install:all
 
 ## Provision Launcher
 
+### Install Docker
+
 The machine that will be running the Cloudpad commands is known as the `launcher`. This machine needs to have docker installed:
 
 ```sh
 $ bundle exec cap production launcher:ensure_docker
+```
+
+### Create Registry
+
+You will also most like need a image registry for your hosts. Cloudpad can help create one on your Launcher host.
+
+```sh
+$ bundle exec cap production launcher:ensure_registry
 ```
 
 ## What's Next?
