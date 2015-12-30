@@ -18,13 +18,11 @@ $ ssh-keygen -t rsa -f host.key
 ```
 The Launcher will now use this key when connecting your hosts.
 
-### Create Host
-
 Now when you create each host, be sure to use the `host.key.pub` as the access key for the server.
 
 ## Registering a new host
 
-After you've setup your deployment directory, you'll want to register all your hosts that support your application's containers. To add a new host, run the following command:
+After you've created your hosts, you'll want to register them with Cloudpad. To register a new host, run the following command:
 
 ```sh
 $ bundle exec cap production hosts:add
@@ -33,7 +31,7 @@ $ bundle exec cap production hosts:add
 
 ## Provisioning a new host (Ubuntu)
 
-For Ubuntu, Docker and some of it's necessary auxillary services are not automatically installed. Cloudpad will take care of this for you. After registering your hosts, run the following command to provision them:
+For Ubuntu, Docker and some of it's necessary auxiliary services are not automatically installed. Cloudpad will take care of this for you. After registering your hosts, run the following command to provision them:
 
 ```sh
 $ bundle exec cap production hosts:provision
