@@ -36,3 +36,4 @@ It is recommended that the images that you build be built on top of Phusion Base
 
 1. Run etcd on Launcher instead of on hosts (as docker container)
 2. Better tagging of built and stored images for rollbacks
+3. Add tutorial in wiki for running an app across multiple containers
