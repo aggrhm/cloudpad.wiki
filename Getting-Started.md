@@ -43,7 +43,17 @@ Delete everything in `config/deploy.rb`
 
 ```ruby
 # config/deploy.rb
-# This is your configuration file. Let's make it empty for now...
+# This is your configuration file. Let's set the basics for now...
+
+# config valid only for Capistrano 3.1
+lock '3.2.1'
+
+set :application, 'myapp'              # the name of this application
+set :docker_version, '1.9.1-0~trusty'  # which docker version you'd like to install
+set :host_subnet, '10.250.10.0/24'     # the subnet of your environment
+set :registry, '10.250.10.5:5000'      # the host of your registry
+set :insecure_registry, true           # specify if registry is secure or not
+set :etcd_client_url, 'http://10.250.10.5:2379'  # The URL for all containers to reach etcd
 ```
 
 ## Directory Structure
