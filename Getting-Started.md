@@ -54,7 +54,7 @@ set :host_subnet, '10.250.10.0/24'     # the subnet of your environment
 set :registry, '10.250.10.5:5000'      # the host of your registry
 set :insecure_registry, true           # specify if registry is secure or not
 set :etcd_client_url, 'http://10.250.10.5:2379'  # the URL for all containers to reach etcd
-set :nfs_shared_path, '/shared/'       # where your nfs should be mounted on launcher
+set :nfs_shared_path, '/shared'       # where your nfs should be mounted on launcher
 ```
 
 ## Directory Structure
