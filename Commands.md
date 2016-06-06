@@ -3,6 +3,21 @@ Running a command in Cloudpad will generally take the following form:
     $ bundle exec cap <stage> <command> <option flags>
     $ bundle exec cap production docker:add type=job
 
+## Nodes
+
+### nodes:add
+
+Add a node to Cloudpad
+
+    $ bundle exec cap production nodes:add
+
+### nodes:provision
+
+Provisions all Ubuntu nodes to ensure docker is installed and puppet manifests have been applied.
+
+    $ bundle exec cap production nodes:provision
+
+
 ## Building Images
 
 ### docker:build
@@ -53,12 +68,3 @@ List all the running containers on all hosts.
 SSH into a container with the specified name.
 
     $ bundle exec cap production docker:ssh name=<name>
-
-
-## Provisioning Hosts
-
-### hosts:provision
-
-Provisions all Ubuntu hosts to ensure docker and etcd are both installed and properly configured and running.
-
-    $ bundle exec cap production hosts:provision
