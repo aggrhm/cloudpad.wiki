@@ -72,6 +72,8 @@ The directory structure is integral to how Cloudpad works. Below is an outline o
 	
 * `manifests/` - directory for holding all Dockerfile manifests
 
+* `puppet/` - directory for Puppet manifests and modules (https://docs.puppet.com/)
+
 
 ## Installing Extension Files
 
