@@ -53,7 +53,8 @@ set :docker_version, '1.9.1-0~trusty'  # which docker version you'd like to inst
 set :host_subnet, '10.250.10.0/24'     # the subnet of your environment
 set :registry, '10.250.10.5:5000'      # the host of your registry
 set :insecure_registry, true           # specify if registry is secure or not
-set :etcd_client_url, 'http://10.250.10.5:2379'  # The URL for all containers to reach etcd
+set :etcd_client_url, 'http://10.250.10.5:2379'  # the URL for all containers to reach etcd
+set :nfs_shared_path, '/shared/'       # where your nfs should be mounted on launcher
 ```
 
 ## Directory Structure
