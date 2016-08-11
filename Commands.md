@@ -3,6 +3,15 @@ Running a command in Cloudpad will generally take the following form:
     $ bundle exec cap <stage> <command> <option flags>
     $ bundle exec cap production docker:add type=job
 
+
+## Launcher
+
+### launcher:provision
+
+Install docker, etcd, and puppet on the launcher node
+
+    $ bundle exec cap production launcher:provision
+
 ## Nodes
 
 ### nodes:add
@@ -28,19 +37,6 @@ Builds the docker images specified by your configuration, tags them as `latest`,
 
 
 ## Deploying Images
-
-### docker:add
-
-Adds a new running container with the container type specified to an eligible host.
-
-    $ bundle exec cap production docker:add type=<type> [count=<count>]
-
-### docker:remove
-
-Removes a running container with the specified name or type.
-
-    $ bundle exec cap production docker:remove type=<type>
-    $ bundle exec cap production docker:remove name=<name>
 
 ### docker:update
 
